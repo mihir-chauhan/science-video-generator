@@ -129,7 +129,7 @@ Read that table honestly: final renders are about the same speed per second of f
 quicker on this small job. scivid's `motion` style is far slower (185 s here) because of its
 full-frame effects. What is faster is the part you repeat hundreds of times while building a scene:
 change a line, look at the frame. Because a frame depends only on its timestamp, scivid jumps straight
-to it. Manim has to step through the scene to get there, so the wait grows with the length of the scene.
+to it. Manim runs the scene from its start to reach the frame it renders.
 
 ### Timing to a narration
 
